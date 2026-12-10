@@ -1,61 +1,109 @@
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f2a44&height=140&section=header&text=peruvianMiau&fontSize=48&fontColor=e6edf3&fontAlignY=45&desc=Lima%2C%20Per%C3%BA%20%F0%9F%87%B5%F0%9F%87%AA&descSize=16&descAlignY=70&descColor=ff7eb6" width="100%" alt="header"/>
+<img src="./assets/banner.svg" width="100%" alt="peruvianMiau"/>
  
 <sub>ペルーの開発者 &nbsp;·&nbsp; *Developer from Peru*</sub>
  
+<br/>
+ 
+[![Sobre mí](https://img.shields.io/badge/Sobre_mí-ff7eb6?style=for-the-badge&labelColor=1f2a44)](#sobre-mí--自己紹介)
+[![Stack](https://img.shields.io/badge/Stack-ff7eb6?style=for-the-badge&labelColor=1f2a44)](#stack-tecnológico--技術)
+[![Proyectos](https://img.shields.io/badge/Proyectos-ff7eb6?style=for-the-badge&labelColor=1f2a44)](#proyectos-destacados--プロジェクト)
+[![Contacto](https://img.shields.io/badge/Contacto-ff7eb6?style=for-the-badge&labelColor=1f2a44)](#conectemos--連絡)
+ 
 </div>
  
-## Sobre mí
+<br/>
  
-Soy desarrolladora frontend, con conocimientos de backend e interés en el desarrollo web. Me gusta construir soluciones claras, mantenibles y con atención al detalle.
+## Sobre mí · 自己紹介
+ 
+<table width="100%">
+<tr>
+<td width="62%" valign="top">
+ 
+Soy **desarrolladora frontend**, con conocimientos de backend e interés en el desarrollo web. Me gusta construir soluciones **claras, mantenibles y con atención al detalle**.
  
 Fuera del código, soy fan del anime: me gustan las historias que enseñan disciplina, constancia y trabajo en equipo, valores que también aplico al desarrollar software.
  
-- Actualmente estudiando
-- Aprendiendo nuevas tecnologías
-- Abierta a colaborar en proyectos
-- Contacto: dianaligayoso20@gmail.com
+> *「継続は力なり」*  
+> La constancia es poder.
  
----
+</td>
+<td width="38%" valign="top">
  
-## Stack tecnológico
+<table width="100%">
+<tr><td><b>Ubicación</b></td><td>Lima, Perú</td></tr>
+<tr><td><b>Enfoque</b></td><td>Frontend · Web</td></tr>
+<tr><td><b>Estado</b></td><td>Estudiando</td></tr>
+<tr><td><b>Anime favorito</b></td><td>The Apothecary Diaries</td></tr>
+<tr><td><b>Disponibilidad</b></td><td>Abierta a colaborar</td></tr>
+</table>
  
-**Lenguajes**
+</td>
+</tr>
+</table>
  
-![JavaScript](https://img.shields.io/badge/JavaScript-1f2a44?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/badge/Python-1f2a44?style=flat-square&logo=python&logoColor=3776AB)
-![HTML5](https://img.shields.io/badge/HTML5-1f2a44?style=flat-square&logo=html5&logoColor=E34F26)
-![CSS3](https://img.shields.io/badge/CSS3-1f2a44?style=flat-square&logo=css3&logoColor=1572B6)
+<br/>
  
-**Frameworks y librerías**
+## Stack tecnológico · 技術
  
-![Vite](https://img.shields.io/badge/Vite-1f2a44?style=flat-square&logo=vite&logoColor=646CFF)
-![GSAP](https://img.shields.io/badge/GSAP-1f2a44?style=flat-square&logo=greensock&logoColor=88CE02)
-![Three.js](https://img.shields.io/badge/Three.js-1f2a44?style=flat-square&logo=threedotjs&logoColor=white)
+<table width="100%">
+<tr>
+<td width="22%"><b>Lenguajes</b></td>
+<td>
  
-**Herramientas**
+![JavaScript](https://img.shields.io/badge/JavaScript-1f2a44?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![HTML5](https://img.shields.io/badge/HTML5-1f2a44?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-1f2a44?style=for-the-badge&logo=css3&logoColor=1572B6)
+![Python](https://img.shields.io/badge/Python-1f2a44?style=for-the-badge&logo=python&logoColor=3776AB)
  
-![Git](https://img.shields.io/badge/Git-1f2a44?style=flat-square&logo=git&logoColor=F05032)
-![GitHub](https://img.shields.io/badge/GitHub-1f2a44?style=flat-square&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-1f2a44?style=flat-square&logo=figma&logoColor=F24E1E)
-![Vercel](https://img.shields.io/badge/Vercel-1f2a44?style=flat-square&logo=vercel&logoColor=white)
-![ESLint](https://img.shields.io/badge/ESLint-1f2a44?style=flat-square&logo=eslint&logoColor=4B32C3)
-![VS Code](https://img.shields.io/badge/VS_Code-1f2a44?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
-  
----
+</td>
+</tr>
+<tr>
+<td><b>Frameworks y librerías</b></td>
+<td>
  
-## Proyectos destacados
+![Vite](https://img.shields.io/badge/Vite-1f2a44?style=for-the-badge&logo=vite&logoColor=646CFF)
+![GSAP](https://img.shields.io/badge/GSAP-1f2a44?style=for-the-badge&logo=greensock&logoColor=88CE02)
+![Three.js](https://img.shields.io/badge/Three.js-1f2a44?style=for-the-badge&logo=threedotjs&logoColor=white)
+ 
+</td>
+</tr>
+<tr>
+<td><b>Herramientas</b></td>
+<td>
+ 
+![Git](https://img.shields.io/badge/Git-1f2a44?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-1f2a44?style=for-the-badge&logo=github&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-1f2a44?style=for-the-badge&logo=figma&logoColor=F24E1E)
+![Vercel](https://img.shields.io/badge/Vercel-1f2a44?style=for-the-badge&logo=vercel&logoColor=white)
+![ESLint](https://img.shields.io/badge/ESLint-1f2a44?style=for-the-badge&logo=eslint&logoColor=4B32C3)
+![VS Code](https://img.shields.io/badge/VS_Code-1f2a44?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)
+ 
+</td>
+</tr>
+</table>
+ 
+<br/>
+ 
+## Proyectos destacados · プロジェクト
+ 
+<table width="100%">
+<tr>
+<td>
  
 ### Viora Landing Page
  
-Landing page pública de **Viora**, plataforma SaaS B2B de **ArcadiaDevs** para la gestión de la vecería (alternancia productiva) del olivo en el sur del Perú.
+<sub>ArcadiaDevs &nbsp;·&nbsp; SaaS B2B &nbsp;·&nbsp; Perú</sub>
  
-- Sitio estático de una sola página, empaquetado con **Vite** y desplegado en **Vercel**
-- Animaciones de scroll con **GSAP** (ScrollTrigger, SplitText) y **Lenis**, y efectos 3D con **Three.js** de carga diferida
-- Bilingüe: inglés (por defecto) y español, con traducción en vivo
+Landing page pública de **Viora**, plataforma para la gestión de la vecería (alternancia productiva) del olivo en el sur del Perú.
+ 
+**Lo más destacado**
+ 
+- Animaciones de scroll con **GSAP** y **Lenis**, y efectos 3D con **Three.js** de carga diferida
+- Bilingüe (inglés y español) con traducción en vivo
 - Accesible: ARIA, foco gestionado y soporte para `prefers-reduced-motion`
-- Código ordenado con CSS en metodología BEM, ESLint, Stylelint, Prettier, GitFlow y CI en Pull Requests
+- Código ordenado con BEM, ESLint, Stylelint, Prettier, GitFlow y CI en Pull Requests
 - Diseño basado en Figma, adaptable de móvil (393 px) a escritorio (1440 px)
  
 ![HTML5](https://img.shields.io/badge/HTML5-1f2a44?style=flat-square&logo=html5&logoColor=E34F26)
@@ -69,9 +117,13 @@ Landing page pública de **Viora**, plataforma SaaS B2B de **ArcadiaDevs** para 
 [![Ver sitio](https://img.shields.io/badge/Ver_sitio_en_vivo-ff7eb6?style=for-the-badge&logo=vercel&logoColor=0d1117)](https://viora-landing-page-sable.vercel.app)
 [![Repositorio](https://img.shields.io/badge/Repositorio-1f2a44?style=for-the-badge&logo=github&logoColor=white)](https://github.com/upc-pre-1acc0238-2620-4951-arcadiadevs/viora-landing-page)
  
----
+</td>
+</tr>
+</table>
  
-## Actividad en GitHub
+<br/>
+ 
+## Actividad en GitHub · 活動
  
 <div align="center">
   <picture>
@@ -94,31 +146,16 @@ Landing page pública de **Viora**, plataforma SaaS B2B de **ArcadiaDevs** para 
   </picture>
 </div>
  
----
+<br/>
  
-## Un poco de personalidad
- 
-<table>
-<tr>
-<td><b>Anime favorito</b></td>
-<td>The Apothecary Diaries (Kusuriya no Hitorigoto)</td>
-</tr>
-<tr>
-<td><b>Lema</b></td>
-<td><i>「継続は力なり」</i> — La constancia es poder.</td>
-</tr>
-</table>
- 
----
- 
-## Conectemos
+## Conectemos · 連絡
  
 <div align="center">
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1f2a44?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/diana-li-gayoso-006b22344/)
 [![Email](https://img.shields.io/badge/Email-1f2a44?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:dianaligayoso20@gmail.com)
  
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f2a44&height=60&section=footer" width="100%" alt="footer"/>
+<img src="./assets/footer.svg" width="100%" alt=""/>
  
 </div>
  
