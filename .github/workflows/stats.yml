@@ -2,8 +2,8 @@ name: Generate profile stats
 
 on:
   schedule:
-    - cron: "0 3 * * *"  
-  workflow_dispatch:       
+    - cron: "0 3 * * *"   # todos los días
+  workflow_dispatch:       # permite ejecutarlo a mano
   push:
     branches: [main]
 
@@ -23,6 +23,7 @@ jobs:
         with:
           node-version: 20
 
+      # ---------- Tarjeta de estadísticas ----------
       - name: Stats (oscuro)
         uses: stats-organization/github-readme-stats-action@v2
         with:
@@ -39,6 +40,7 @@ jobs:
           path: profile/stats-light.svg
           token: ${{ env.TOKEN }}
 
+      # ---------- Lenguajes más usados ----------
       - name: Top lenguajes (oscuro)
         uses: stats-organization/github-readme-stats-action@v2
         with:
@@ -55,6 +57,7 @@ jobs:
           path: profile/top-langs-light.svg
           token: ${{ env.TOKEN }}
 
+      # ---------- Calendario de contribuciones con pétalos de sakura ----------
       - name: Calendario sakura
         env:
           GITHUB_TOKEN: ${{ env.TOKEN }}
