@@ -74,10 +74,24 @@ Landing page pública de **Viora**, plataforma SaaS B2B de **ArcadiaDevs** para 
 ## Actividad en GitHub
  
 <div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/stats-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/stats-light.svg" />
+    <img alt="Estadísticas de GitHub" src="./profile/stats-dark.svg" height="180"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/top-langs-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/top-langs-light.svg" />
+    <img alt="Lenguajes más usados" src="./profile/top-langs-dark.svg" height="180"/>
+  </picture>
+</div>
  
-<img src="./profile/stats.svg" height="165" alt="GitHub stats"/>
-<img src="./profile/top-langs.svg" height="165" alt="Top languages"/>
- 
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/sakura-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./profile/sakura-light.svg" />
+    <img alt="Calendario de contribuciones como un jardín de sakura" src="./profile/sakura-dark.svg" width="780"/>
+  </picture>
 </div>
  
 ---
