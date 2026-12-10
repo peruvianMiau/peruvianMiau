@@ -1,73 +1,96 @@
-<!-- Banner con degradado estilo sunset -->
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=peruvianMiau&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=%E3%83%9A%E3%83%AB%E3%83%BC%E3%81%AE%E9%96%8B%E7%99%BA%E8%80%85%20%7C%20Developer%20from%20Peru&descAlignY=58&descSize=18" width="100%" alt="banner"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f2a44&height=140&section=header&text=Miau&fontSize=48&fontColor=e6edf3&fontAlignY=45&desc=%5BTu%20t%C3%ADtulo%5D%20%C2%B7%20Lima%2C%20Per%C3%BA%20%F0%9F%87%B5%F0%9F%87%AA&descSize=16&descAlignY=70&descColor=ff7eb6" width="100%" alt="header"/>
  
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF6FB5&center=true&vCenter=true&width=600&lines=Konnichiwa!+%F0%9F%91%8B+Soy+Miau;Dev+%7C+Otaku+%7C+Gamer+%F0%9F%8E%AE;Convirtiendo+caf%C3%A9+en+c%C3%B3digo+%E2%98%95;Nunca+dejo+de+subir+de+nivel+%E2%9A%94%EF%B8%8F" alt="Typing SVG" />
+<sub>ペルーの開発者 &nbsp;·&nbsp; *Developer from Peru*</sub>
+ 
+</div>
+ 
+## 👋 Sobre mí
+ 
+Soy desarrolladora. Me gusta construir soluciones claras, mantenibles y con atención al detalle.
+ 
+Fuera del código, soy fan del anime: me gustan las historias que enseñan disciplina, constancia y trabajo en equipo, valores que también aplico al desarrollar software.
+ 
+- 🔭 Actualmente estudiando
+- 🌱 Aprendiendo nuevas tecnologias cada dia
+- 🤝 Abierto/a a colaborar
+- 📫 Contacto: dianaligayoso20@gmail.com
+ 
+---
+ 
+## 🛠️ Stack tecnológico
+ 
+**Lenguajes**
+ 
+![JavaScript](https://img.shields.io/badge/JavaScript-1f2a44?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![Python](https://img.shields.io/badge/Python-1f2a44?style=flat-square&logo=python&logoColor=3776AB)
+![HTML5](https://img.shields.io/badge/HTML5-1f2a44?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-1f2a44?style=flat-square&logo=css3&logoColor=1572B6)
+ 
+**Frameworks y librerías**
+ 
+![React](https://img.shields.io/badge/React-1f2a44?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-1f2a44?style=flat-square&logo=nodedotjs&logoColor=339933)
+ 
+**Herramientas**
+ 
+![Git](https://img.shields.io/badge/Git-1f2a44?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-1f2a44?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-1f2a44?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
+ 
+<!-- Ajusta los badges a tus tecnologías reales. Íconos: https://simpleicons.org -->
+ 
+---
+ 
+## 📌 Proyectos destacados
+ 
+| Proyecto | Descripción | Tecnologías |
+|:---------|:------------|:------------|
+| [**Nombre del proyecto 1**](https://github.com/peruvianMiau/REPO-1) | Breve descripción de qué resuelve | `Tech` `Tech` |
+| [**Nombre del proyecto 2**](https://github.com/peruvianMiau/REPO-2) | Breve descripción de qué resuelve | `Tech` `Tech` |
+| [**Nombre del proyecto 3**](https://github.com/peruvianMiau/REPO-3) | Breve descripción de qué resuelve | `Tech` `Tech` |
+ 
+---
+ 
+## 📊 Actividad en GitHub
+ 
+<div align="center">
+ 
+<img src="https://github-readme-stats.vercel.app/api?username=peruvianMiau&show_icons=true&theme=transparent&hide_border=true&title_color=ff7eb6&icon_color=ff7eb6&text_color=8b949e" height="165" alt="GitHub stats"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=peruvianMiau&layout=compact&theme=transparent&hide_border=true&title_color=ff7eb6&text_color=8b949e" height="165" alt="Top languages"/>
  
 </div>
  
 ---
  
-## 🌸 Sobre mí
+## 🎴 Un poco de personalidad
  
-```yaml
-nombre:      Miau
-ubicación:   Perú 🇵🇪
-clase:       Desarrolladora
-nivel:       En constante crecimiento
-hobby:       Anime, manga y videojuegos
-```
- 
-> *"Si no te gusta tu destino, no lo aceptes. Ten el valor de cambiarlo."* — Naruto Uzumaki
- 
----
- 
-## ⚔️ Mi arsenal (Tech Stack)
- 
-<div align="center">
- 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
- 
-</div>
- 
-<!-- Edita esta lista con tus tecnologías reales: https://shields.io / https://simpleicons.org -->
+<table>
+<tr>
+<td><b>Anime favorito</b></td>
+<td>[Tu anime favorito]</td>
+</tr>
+<tr>
+<td><b>Lema</b></td>
+<td><i>「継続は力なり」</i> — La constancia es poder.</td>
+</tr>
+<tr>
+<td><b>Mientras codeo</b></td>
+<td>[Lo-fi / openings / etc.] 🎧</td>
+</tr>
+</table>
  
 ---
  
-## 📊 Estadísticas del jugador
+## 🤝 Conectemos
  
 <div align="center">
  
-<img src="https://github-readme-stats.vercel.app/api?username=peruvianMiau&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff6fb5&icon_color=ffb86c&text_color=ffffff" height="170" alt="stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=peruvianMiau&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=ff6fb5&text_color=ffffff" height="170" alt="top langs"/>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-1f2a44?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/diana-li-gayoso-006b22344/)
+[![Email](https://img.shields.io/badge/Email-1f2a44?style=for-the-badge&logo=gmail&logoColor=EA4335)](dianaligayoso20@gmail.com)
  
-<img src="https://streak-stats.demolab.com?user=peruvianMiau&theme=radical&hide_border=true&background=0d1117&ring=ff6fb5&fire=ffb86c&currStreakLabel=ffffff" alt="streak"/>
- 
-</div>
- 
- 
----
- 
-## 📫 Únete a mi party
- 
-<div align="center">
- 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/TU-USUARIO)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/TU-ID)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:TU-CORREO@gmail.com)
- 
-<br/>
- 
-*「諦めない」 — No te rindas.*
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:1f2a44&height=60&section=footer" width="100%" alt="footer"/>
  
 </div>
  
