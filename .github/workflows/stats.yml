@@ -1,9 +1,9 @@
-name: Generate GitHub stats cards
+name: Generate profile stats
 
 on:
   schedule:
-    - cron: "0 3 * * *"   # todos los días
-  workflow_dispatch:       # permite ejecutarlo a mano
+    - cron: "0 3 * * *"  
+  workflow_dispatch:       
   push:
     branches: [main]
 
@@ -13,29 +13,61 @@ permissions:
 jobs:
   stats:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v4
 
-      - name: Stats card
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Stats (oscuro)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&theme=transparent&hide_border=true&title_color=ff7eb6&icon_color=ff7eb6&text_color=8b949e
-          path: profile/stats.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=transparent&title_color=ff7eb6&icon_color=ff7eb6&text_color=c9d1d9&ring_color=ff7eb6
+          path: profile/stats-dark.svg
+          token: ${{ env.TOKEN }}
 
-      - name: Top languages card
+      - name: Stats (claro)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&theme=transparent&title_color=c2185b&icon_color=c2185b&text_color=24292f&ring_color=c2185b
+          path: profile/stats-light.svg
+          token: ${{ env.TOKEN }}
+
+      - name: Top lenguajes (oscuro)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&theme=transparent&hide_border=true&title_color=ff7eb6&text_color=8b949e
-          path: profile/top-langs.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
+          options: username=${{ github.repository_owner }}&layout=compact&hide_border=true&theme=transparent&title_color=ff7eb6&text_color=c9d1d9
+          path: profile/top-langs-dark.svg
+          token: ${{ env.TOKEN }}
 
-      - name: Commit changes
+      - name: Top lenguajes (claro)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&hide_border=true&theme=transparent&title_color=c2185b&text_color=24292f
+          path: profile/top-langs-light.svg
+          token: ${{ env.TOKEN }}
+
+      - name: Calendario sakura
+        env:
+          GITHUB_TOKEN: ${{ env.TOKEN }}
+        run: >-
+          node scripts/sakura-calendar.mjs
+          --user "${{ github.repository_owner }}"
+          --out-dark profile/sakura-dark.svg
+          --out-light profile/sakura-light.svg
+
+      - name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add profile/*.svg
-          git diff --cached --quiet || git commit -m "chore: update stats cards"
+          git add profile
+          git diff --cached --quiet || git commit -m "chore: update profile stats"
           git push
