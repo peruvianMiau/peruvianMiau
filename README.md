@@ -28,6 +28,8 @@ Fuera del código, soy fan del anime: me gustan las historias que enseñan disci
 > *「継続は力なり」*  
 > La constancia es poder.
  
+[![Mi portafolio](https://img.shields.io/badge/Mi_portafolio-ff7eb6?style=for-the-badge&logo=githubpages&logoColor=0d1117)](https://peruvianmiau.github.io/PortafolioPeruvianMiau/)
+ 
 </td>
 <td width="38%" valign="top">
  
@@ -116,7 +118,6 @@ Landing page pública de **Viora**, plataforma para la gestión de la vecería (
  
 [![Ver sitio](https://img.shields.io/badge/Ver_sitio_en_vivo-ff7eb6?style=for-the-badge&logo=vercel&logoColor=0d1117)](https://viora-landing-page-sable.vercel.app)
 [![Repositorio](https://img.shields.io/badge/Repositorio-1f2a44?style=for-the-badge&logo=github&logoColor=white)](https://github.com/upc-pre-1acc0238-2620-4951-arcadiadevs/viora-landing-page)
-[![Portafolio](https://img.shields.io/badge/Mi_portafolio-c93d83?style=for-the-badge&logo=githubpages&logoColor=white)](https://peruvianmiau.github.io/PortafolioPeruvianMiau/)
  
 </td>
 </tr>
