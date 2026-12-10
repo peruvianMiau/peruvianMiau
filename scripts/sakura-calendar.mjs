@@ -1,13 +1,4 @@
 #!/usr/bin/env node
-// Dibuja tu calendario de contribuciones de GitHub como un jardín de sakura
-// animado (pétalos cayendo). Genera dos SVG: uno para tema oscuro y otro claro.
-//
-// Uso:
-//   GITHUB_TOKEN=... node scripts/sakura-calendar.mjs --user peruvianMiau \
-//     --out-dark assets/sakura-dark.svg --out-light assets/sakura-light.svg
-//
-// Para probar sin token:
-//   node scripts/sakura-calendar.mjs --data ejemplo.json --out-dark d.svg --out-light l.svg
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname } from "node:path";
 
@@ -44,7 +35,6 @@ function arg(name) {
   return i > -1 ? process.argv[i + 1] : undefined;
 }
 
-// Generador pseudoaleatorio con semilla: el SVG solo cambia cuando cambian los datos.
 function rng(seed) {
   let a = seed >>> 0;
   return () => {
